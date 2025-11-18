@@ -1,0 +1,165 @@
+/* APPLE MUSIC UI THEME */
+:root {
+  --primary: #fa235e; /* Apple Music Pink */
+  --text-light: #ffffff;
+  --text-dark: #d1d1d1;
+  --background-dark: #111111;
+  --card-dark: rgba(255,255,255,0.08);
+  --glass-border: rgba(255,255,255,0.15);
+}
+
+/* GENERAL RESET */
+body {
+  margin: 0;
+  background: var(--background-dark);
+  color: var(--text-light);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif;
+}
+
+/* LOADING SCREEN */
+.loading-screen {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--background-dark);
+  color: var(--text-light);
+}
+
+/* LANDING PAGE */
+.landing-container {
+  height: 100vh;
+  background: var(--background-dark);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.landing-title {
+  font-size: 4rem;
+  font-weight: 800;
+}
+
+.enter-btn {
+  background: var(--primary);
+  color: white;
+  padding: 12px 30px;
+  border-radius: 25px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.25s;
+}
+
+.enter-btn:hover {
+  opacity: 0.9;
+  transform: scale(1.04);
+}
+
+/* NAVBAR */
+.store-navbar {
+  position: sticky;
+  top: 0;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 25px;
+  backdrop-filter: blur(15px);
+  background: rgba(15,15,15,0.6);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.brand-logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-light);
+}
+
+/* MAIN CONTENT */
+.store-content {
+  padding: 40px 25px;
+  max-width: 1300px;
+  margin: auto;
+}
+
+/* FOOTER */
+.store-footer {
+  text-align: center;
+  padding: 20px 0;
+  color: var(--text-dark);
+  font-size: 0.9rem;
+}
+
+/* CARD GRID */
+.row.g-4 {
+  margin-top: 10px;
+}
+
+/* CARD */
+.card {
+  border-radius: 20px;
+  background: var(--card-dark);
+  border: 1px solid var(--glass-border);
+  transition: 0.3s ease;
+  color: var(--text-light);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.badge.bg-secondary {
+  background: var(--primary) !important;
+}
+
+.btn-outline-primary {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.btn-outline-primary:hover {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+.btn-outline-danger {
+  border-color: #ff4d4d;
+  color: #ff4d4d;
+}
+
+.btn-outline-danger:hover {
+  background: #ff4d4d;
+  border-color: #ff4d4d;
+  color: #fff;
+}
+
+/* FILE INPUT */
+input[type="file"] {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid var(--glass-border);
+  color: var(--text-light);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .landing-title {
+    font-size: 3rem;
+  }
+}
